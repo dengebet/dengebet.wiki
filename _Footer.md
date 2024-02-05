@@ -1,1 +1,1 @@
-🍄 🍄 Dengebet giriş: https://bit.ly/dengebet-link 🍄 🍄
+🍄 🍄 Dengebet giriş: https://bit.ly/dengebet-linki 🍄 🍄
